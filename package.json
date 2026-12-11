@@ -1,0 +1,77 @@
+{
+  "name": "moyu-reader",
+  "displayName": "MoYu Reader",
+  "description": "在 VS Code 侧栏阅读本地 TXT/EPUB，支持右键划线与想法、老板键多模板伪装，以及可选的微信读书热门划线与书友想法融合。",
+  "version": "1.0.0",
+  "publisher": "xingleq",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xingleq/vscode-moyu-reader"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "reader",
+    "epub",
+    "txt",
+    "moyu",
+    "weread",
+    "book"
+  ],
+  "activationEvents": [
+    "onView:moyu-reader.view",
+    "onCommand:moyu-reader.bossToggle"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "moyu-reader",
+          "title": "MoYu Reader",
+          "icon": "icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "moyu-reader": [
+        {
+          "type": "webview",
+          "id": "moyu-reader.view",
+          "name": "MoYu Reader"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "moyu-reader.bossToggle",
+        "title": "Toggle Boss Key",
+        "category": "MoYu Reader"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "moyu-reader.bossToggle",
+        "key": "ctrl+alt+r",
+        "mac": "cmd+alt+r"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "npm run compile && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.2.0",
+    "typescript": "^5.7.0"
+  }
+}

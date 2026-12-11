@@ -1,0 +1,25 @@
+:root {
+  --openidea-fg: var(--vscode-sideBar-foreground, var(--vscode-foreground, CanvasText));
+  --openidea-fg-muted: var(--vscode-descriptionForeground, var(--vscode-disabledForeground, GrayText));
+  --openidea-bg: var(--vscode-sideBar-background, var(--vscode-editor-background, Canvas));
+  --openidea-bg-elevated: var(--vscode-editorWidget-background, var(--vscode-sideBarSectionHeader-background, var(--vscode-sideBar-background, Canvas)));
+  --openidea-bg-input: var(--vscode-input-background, var(--vscode-dropdown-background, ButtonFace));
+  --openidea-bg-hover: var(--vscode-list-hoverBackground, var(--vscode-toolbar-hoverBackground, ButtonFace));
+  --openidea-bg-selected: var(--vscode-list-activeSelectionBackground, var(--vscode-button-background, Highlight));
+  --openidea-border: var(--vscode-panel-border, var(--vscode-sideBar-border, var(--vscode-widget-border, GrayText)));
+  --openidea-accent: var(--vscode-textLink-foreground, var(--vscode-focusBorder, Highlight));
+  --openidea-link: var(--vscode-textLink-foreground, LinkText);
+  --openidea-font-ui: var(--vscode-font-family, system-ui);
+  --openidea-font-mono: var(--vscode-editor-font-family, monospace);
+}
+
+body {
+  padding: 0;
+}
+
+.toolbar button[aria-pressed=true],
+.primary,
+.dialog-list button[aria-current=true],
+.panel-tabs button[aria-selected=true] {
+  color: var(--vscode-list-activeSelectionForeground, var(--vscode-button-foreground, inherit));
+}
