@@ -1,5 +1,5 @@
 {
-  "name": "moyu-reader",
+  "name": "moyu-chapter-reader",
   "displayName": "MoYu Reader",
   "description": "在 VS Code 侧栏阅读本地 TXT/EPUB，支持右键划线与想法、老板键多模板伪装，以及可选的微信读书热门划线与书友想法融合。",
   "version": "1.0.0",

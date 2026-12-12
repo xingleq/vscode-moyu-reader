@@ -6,7 +6,7 @@
 
 ## 安装与打开
 
-1. 在 VS Code 扩展视图点击右上角 `...` → **从 VSIX 安装...**，选择 `moyu-reader-1.0.0.vsix`（或在终端运行 `code --install-extension moyu-reader-1.0.0.vsix`）。
+1. 在 VS Code 扩展视图点击右上角 `...` → **从 VSIX 安装...**，选择 `moyu-chapter-reader-1.0.0.vsix`（或在终端运行 `code --install-extension moyu-chapter-reader-1.0.0.vsix`）。
 2. 在左侧活动栏点击 **MoYu Reader** 书本图标即可打开阅读器（可将视图拖拽到右侧辅助侧栏，与代码并排阅读）。
 3. 点击顶部书架图标 → 「打开书籍」导入本地 TXT 或 EPUB。
 
@@ -28,7 +28,7 @@ npm run compile
 npm run package
 ```
 
-执行后会在项目根目录生成 `moyu-reader-1.0.0.vsix`。
+执行后会在项目根目录生成 `moyu-chapter-reader-1.0.0.vsix`。
 
 ## 隐私与数据存储
 
